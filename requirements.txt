@@ -1,0 +1,18 @@
+## Technologies Used
+- Python
+- Pandas
+- Scikit-learn
+- Matplotlib
+
+## Features
+- Reads salary data from CSV
+- Trains a Linear Regression model
+- Calculates R² Score
+- Predicts salary based on user input
+- Visualizes salary trends
+
+## How to Run
+
+pip install -r requirements.txt
+
+python salary_prediction.py
